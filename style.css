@@ -1,0 +1,190 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.Sun 
+{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background: url(https://www.tvtime.com/_next/image?url=https%3A%2F%2Fartworks.thetvdb.com%2Fbanners%2Fv4%2Fseries%2F342152%2Fbackgrounds%2F686e5b4a2de20.jpg&w=3840&q=75);
+    background-size: cover;
+    background-position: right;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 0 10px rgba(255, 141, 0, 1);
+}
+
+.Container 
+{
+    width: 200pvh;
+    height: 210vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://i.pinimg.com/1200x/66/0e/53/660e53e37d6e3c75c53953835230c0e6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.Earth 
+{
+    height: 75px;
+    width: 75px;
+    border-radius: 100%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYZl_JX4X9HpRrGYH6Uzkdlya56f-mDzycw&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    animation: Earth-Orbit 15s infinite;
+    animation-timing-function: linear;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgb(27, 43, 222);
+}
+
+.Earth:after
+{
+    content: "";
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    position: absolute;
+    background: url(https://i.ytimg.com/vi/cxKB1QSnyDo/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGGIgYihiMA8=&rs=AOn4CLBw-zNSXwqeoTEL0u9RZifrXydS3w);
+    background-position: center;
+    border: none;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    animation: Moon-Orbit 5s linear infinite;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+}
+
+.Mercury 
+{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    background-image: url(https://i.pinimg.com/736x/a8/54/85/a85485227b157032204468871171227b.jpg);
+    background-size: cover;
+    background-position: center;
+    animation: Mercury-Orbit 30s infinite;
+    animation-timing-function: linear;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgb(255, 234, 0);
+}
+.Venus 
+{
+    height: 125px;
+    width: 125px;
+    border-radius: 50%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmn-Fmh5Qf3KqgnaeqP_wEnOhU7A8hXqWW2QxxI83tBgVe7sUcrEqs01OB8073fzS3_B8&usqp=CAU);
+    background-size: cover;
+    background-position: center;
+    animation: Venus-Orbit 45s linear infinite;
+    animation-timing-function: linear;
+    position: absolute;
+    justify-content: center;
+    align-items: center; 
+    box-shadow: 0 0 10px rgb(34, 255, 0);
+}
+.Mars  
+{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmjFtdxMsIjckDgj6JUpKYxLoYR_BC5t1cg&s);
+    background-size: cover;
+    background-position: center;
+    animation: Mars-Orbit 60s linear infinite;
+    animation-timing-function: linear;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgb(255, 2, 2);
+}
+.Star 
+{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+    justify-content: center;
+    background: url(https://assets.science.nasa.gov/dynamicimage/assets/science/astro/universe/internal_resources/496/Sun_Emits_Flare.jpeg?w=1024&h=1024&fit=clip&crop=faces%2Cfocalpoint);
+    background-size: cover;
+    background-position: center;
+    border: none;
+    box-shadow: 0 0 10px rgb(255, 234, 0);
+
+}
+
+@keyframes Earth-Orbit
+{
+
+    from {
+        transform: rotate(0deg) translate(450px) rotate(0deg);
+        
+    }
+
+    to {
+
+        transform: rotate(360deg) translate(450px) rotate(-360deg);
+    }
+}
+
+
+@keyframes Moon-Orbit
+{
+
+    from {
+        transform: rotate(0deg) translate(100px) rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg) translate(100px) rotate(-360deg);
+    }
+}
+
+@keyframes Mercury-Orbit
+{
+
+    from {
+        transform: rotate(0deg) translate(480px) rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg) translate(480px) rotate(-360deg);
+    }
+}
+
+@keyframes Venus-Orbit
+{ 
+    from
+
+    { transform: rotate(0deg) translate(500px) rotate(0deg) ;}
+    to
+    
+    { transform: rotate(360deg) translate(500px) rotate(-360deg);}
+}
+
+@keyframes Mars-Orbit
+{
+
+    from {
+        transform: rotate(0deg) translate(530px) rotate(0deg);
+    }
+
+    to {
+
+        transform: rotate(360deg) translate(530px) rotate(-360deg);
+    }
+}
